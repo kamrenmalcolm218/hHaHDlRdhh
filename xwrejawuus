@@ -1,0 +1,16 @@
+import random
+
+animals = ['dog', 'cat', 'rabbit', 'bird', 'fish']
+
+for i in range(10):
+    print(random.choice(animals))
+
+colors = ['red', 'blue', 'green', 'yellow', 'purple']
+
+for i in range(15):
+    print(random.choice(colors))
+
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+for i in range(20):
+    print(random.choice(numbers))
